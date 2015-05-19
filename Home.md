@@ -43,7 +43,7 @@ The parameter the error relates to if the error is parameter-specific. You can u
 
 ## Methods
 
-* `submit` 
+###`submit` 
 
 >Attributes
 
