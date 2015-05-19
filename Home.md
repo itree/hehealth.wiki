@@ -41,23 +41,3 @@ optional
 The parameter the error relates to if the error is parameter-specific. You can use this to display a message near the correct form field, for example.
 
 
-## Methods
-
-###`submit` 
-
->Attributes
-
->`created` timestamp  
->`left1`  °C   
->`right1`  °C   
->`left2`  °C   
->`right2`  °C   
->`left3`  °C   
->`right3`  °C   
->`left4`  °C   
->`right4`  °C   
->`left5`  °C   
->`right5`  °C   
->`left6`  °C   
->`right6`  °C
-
