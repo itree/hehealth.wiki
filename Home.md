@@ -23,10 +23,10 @@ Stripe uses conventional HTTP response codes to indicate success or failure of a
 Not all errors map cleanly onto HTTP response codes, however. When a request is valid but does not complete successfully (e.g. a card is declined), we return a 402 error code.
 
 
-### Attributes
+>Attributes
 
 * `type`
-The type of error returned. Can be invalid_request_error, api_error.
+The type of error returned. Can be `invalid_request_error`, `api_error`.
 
 * `message` 
 optional
