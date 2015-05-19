@@ -32,11 +32,11 @@ The type of error returned. Can be invalid_request_error, api_error.
 optional
 A human-readable message giving more details about the error. For card errors, these messages can be shown to your users.
 
-*`code` 
+* `code` 
 optional
 For card errors, a short string from amongst those listed on the right describing the kind of card error that occurred.
 
-*`param` 
+* `param` 
 optional
 The parameter the error relates to if the error is parameter-specific. You can use this to display a message near the correct form field, for example.
 
