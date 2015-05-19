@@ -47,8 +47,8 @@ The parameter the error relates to if the error is parameter-specific. You can u
 
 >Attributes
 
->`created` timestamp  
->`left1`  °C   
+* `created` timestamp  
+* `left1`  °C   
 * `right1`  °C   
 * `left2`  °C   
 * `right2`  °C   
