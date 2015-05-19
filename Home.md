@@ -44,7 +44,7 @@ The parameter the error relates to if the error is parameter-specific. You can u
 ## Methods
 
 * `submit` 
->Attributes
+> Attributes
 >> * `created` timestamp  
 >> * `left1`  °C   
 >> * `right1`  °C   
